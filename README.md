@@ -1,3 +1,21 @@
+# SpeedRun Ethereum · Challenge 0: Tokenization
+
+| Mục | Link |
+|---|---|
+| Trạng thái trên SpeedRun Ethereum | **ACCEPTED** (18/12/2026) |
+| App trên Vercel (mạng Sepolia) | https://challenge-0-azure.vercel.app |
+| Contract `YourCollectible` trên Sepolia (đã verify) | https://sepolia.etherscan.io/address/0x58e434d0cd9b9f48db5d9370ac9e78379b9041a9 |
+
+Kết quả `yarn test`:
+
+![yarn test](docs/ch0-yarn-test.png)
+
+Trạng thái bài nộp trên SpeedRun Ethereum:
+
+![submission accepted](docs/ch0-submission-accepted.png)
+
+---
+
 # 🏗 Scaffold-ETH 2
 
 <h4 align="center">
